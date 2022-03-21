@@ -1,2 +1,0 @@
-[The Enneagram of Society]
-[The_Enneagram_of_Society_Healing_the_Soul_to_Heal_the_World_2004_by_Claudio_Naranjo.pdf](https://github.com/plsticclove/enneagram-books/files/8319585/The_Enneagram_of_Society_Healing_the_Soul_to_Heal_the_World_2004_by_Claudio_Naranjo.pdf)
