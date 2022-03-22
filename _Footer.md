@@ -1,3 +1,13 @@
+## Oscar Ichazo
+
+[Arica 1](https://doc-0o-24-docs.googleusercontent.com/docs/securesc/9t2ahgss07oil941s6be26427vs7jmt1/uldbjjronselk0o9qbsl747jmigvuapn/1647986925000/13912043674843127041/15055967061283707517Z/1wUkiWJyuqT3a9CgVUU8LybFno4urrL86?e=download&nonce=vcm2vbud4rp5c&user=15055967061283707517Z&hash=9jsah2oml1rmeo0mguf9fbgml234sna4)
+
+[Arica 2](https://doc-10-24-docs.googleusercontent.com/docs/securesc/9t2ahgss07oil941s6be26427vs7jmt1/9upabcgb94bnp7dh8ig0u57st04g61ek/1647987225000/13912043674843127041/15055967061283707517Z/1Md_yeCMVtQ-GGB8EbXQeL7ran-0bCwif?e=download)
+
+[Arica 3](https://doc-14-24-docs.googleusercontent.com/docs/securesc/9t2ahgss07oil941s6be26427vs7jmt1/uibuf587mipamhvv7b3kgv7q8se4oga0/1647987225000/13912043674843127041/15055967061283707517Z/1wiqN-Fad7w-3py-2xS7cIkqZcSSkKaVN?e=download)
+
+[Arica 4](https://doc-04-24-docs.googleusercontent.com/docs/securesc/9t2ahgss07oil941s6be26427vs7jmt1/pguv6gm8r114jt4gj0tlvnh7tvcadtcu/1647987225000/13912043674843127041/15055967061283707517Z/1TRHqN3gcUBOZpOx9Ky2btBmatE-9F0Q8?e=download)
+
 ## Claudio Naranjo
 
 [The Enneagram of Society](https://github.com/plsticclove/enneagram-books/files/8319593/The_Enneagram_of_Society_Healing_the_Soul_to_Heal_the_World_2004_by_Claudio_Naranjo.pdf)
