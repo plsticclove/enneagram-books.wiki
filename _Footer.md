@@ -21,3 +21,6 @@
 ## Eli Jaxon-Bear
 
 [From Fixation to Freedom](https://cdn.discordapp.com/attachments/878779204936794162/878781400399085618/From_Fixation_to_Freedom_The_Enneagram_of_Liberation_2006_by_Eli_Jaxon-Bear.pdf)
+
+## Helen Palmer
+[The Enneagram](https://cdn.discordapp.com/attachments/853744124875243540/955948977738616852/The_Enneagram_Understanding_Yourself_and_the_Others_in_Your_Life_1988_by_Helen_Palmer.pdf)
